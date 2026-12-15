@@ -1,6 +1,6 @@
 version: 1
 agents:
-  - id: prix/code-reviewer
+  - id: claude
     on:
       pull_request:
         types: [opened, synchronize]
